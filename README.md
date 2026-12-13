@@ -13,7 +13,7 @@
 |---|---|---|---|
 | 1 | Vũ Thành Tráng | A55144 | Khám phá, làm sạch dữ liệu và tạo thuộc tính mới |
 | 2 | Lê Thị Thuỳ Linh | A54792 | Phân tích nhu cầu đặt phòng và tỷ lệ hủy phòng |
-| 3 | Nguyễn Thị Thuỷ | Điền MSV | So sánh khách sạn, trực quan hóa và tổng hợp kết quả |
+| 3 | Nguyễn Thị Thuỷ | A54289 | So sánh khách sạn, trực quan hóa và tổng hợp kết quả |
 
 ## 3. Nguồn dữ liệu
 
