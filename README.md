@@ -44,7 +44,7 @@
 - Seaborn
 - Jupyter Notebook
 - GitHub
-- Power BI (tùy chọn)
+- Power BI
 
 ## 6. Hướng dẫn chạy
 
